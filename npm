@@ -1,0 +1,3 @@
+git stash push -m "WIP: add login form"
+git pull --rebase
+git stash pop
